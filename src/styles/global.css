@@ -209,7 +209,7 @@ th {
   height: var(--nav-h);
   background: color-mix(in srgb, var(--bg) 82%, transparent);
   backdrop-filter: blur(12px);
-  -webkit-backdrop-filter: blur(12px);
+  /* -webkit-backdrop-filter: blur(12px); */
   border-bottom: 1px solid var(--border);
 }
 
@@ -1284,4 +1284,4 @@ body.has-deck .site-footer {
     padding: 0.35rem 0.5rem;
     font-size: 0.9rem;
   }
-
+}

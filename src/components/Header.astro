@@ -3,8 +3,8 @@ import ThemeToggle from './ThemeToggle.astro';
 import { site, withBase } from '../data/site';
 
 const navLinks = [
-  { href: '/', label: 'Home' },
-  { href: '/work', label: 'Work' },
+  { href: '/', label: 'Inicio' },
+  { href: '/about', label: 'Acerca de mí' },
   { href: '/blog', label: 'Blog' },
 ].map((l) => ({ ...l, href: withBase(l.href) }));
 ---

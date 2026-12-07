@@ -12,13 +12,13 @@ const counts = new Map<string, number>();
 for (const p of allPosts) for (const t of p.data.tags) counts.set(t, (counts.get(t) ?? 0) + 1);
 ---
 
-<Layout title="Blog" description="Notes, essays, and the occasional tangent — everything I've written lately.">
+<Layout title="Blog" description="Artículos, conocimientos y experiencias sobre arquitectura de soluciones, negocio y tecnología.">
   <section class="section">
     <div class="container">
       <p class="eyebrow">Blog</p>
-      <h1>Writings</h1>
+      <h1>Ideas, arquitectura y tecnología</h1>
       <p class="muted" style="max-width: 60ch;">
-        Things I'm learning, building, or thinking about — sometimes technical, sometimes not.
+        Artículos, conocimientos y experiencias sobre arquitectura de soluciones, negocio y tecnología.
       </p>
 
       {tags.length > 0 && (

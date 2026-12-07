@@ -11,13 +11,13 @@ const links = Object.values(site.socials).filter((s) => s.url.startsWith('http')
 ---
 
 <Layout
-  title="Work"
-  description={current ? `${site.author.name} — ${current.role} at ${current.company}.` : `${site.author.name}'s work experience.`}
+  title="Acerca de mí"
+  description={current ? `${site.author.name} — ${current.role} en ${current.company}.` : `Experiencia laboral de ${site.author.name}.`}
   image="/img/og.jpg"
 >
   <section class="section">
     <div class="container">
-      <p class="eyebrow">Work</p>
+      <p class="eyebrow">Acerca de mí</p>
       <h1>{site.author.name}</h1>
       {current && (
         <p class="muted" style="margin: 0 0 0.25rem;">

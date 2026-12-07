@@ -5,6 +5,7 @@ date: 2026-07-02
 tags: [travel]
 category: life
 description: Work pages prove you can do things. Travel pages remember why you do them. A short argument for keeping both.
+draft: true
 ---
 
 Resumés compress people into bullets. A travel log does the opposite — it's the only part of a personal site that gets *more* interesting over time, because it accumulates stories instead of job titles.

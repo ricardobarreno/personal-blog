@@ -1,5 +1,5 @@
 ---
-import { typingRoles } from '../data/resume';
+import { certifications, typingRoles } from '../data/resume';
 import { site, withBase } from '../data/site';
 import Icon from './Icon.astro';
 
@@ -13,16 +13,41 @@ const lastName = nameParts.join(' ');
   <div class="stars" aria-hidden="true"></div>
   <div class="container hero-inner">
     <div>
-      <p class="hero-greeting">Hello, I'm</p>
+      <p class="hero-greeting">¡Hola!, soy</p>
       <h1>{firstName} {lastName && <span class="accent">{lastName}</span>}</h1>
       <p class="hero-typed">
         <span class="typed" id="typed-roles" data-roles={rolesJson}></span><span class="typed-cursor" aria-hidden="true">▍</span>
       </p>
 
       <p class="hero-bio">
-        Write a short bio here — who you are, what you build, what you're
-        curious about. Two or three sentences is plenty.
+        Arquitecto de Soluciones enfocado en conectar la estrategia del 
+        negocio con soluciones tecnológicas.
       </p>
+
+      {certifications.length > 0 && (
+        <div class="certification-row" aria-label="Certificaciones">
+          {certifications.map((certification) => (
+            certification.url ? (
+              <a
+                class="certification-badge"
+                href={withBase(certification.url)}
+                target={certification.url.startsWith('http') ? '_blank' : undefined}
+                rel={certification.url.startsWith('http') ? 'noopener noreferrer' : undefined}
+              >
+                {certification.badge && <img src={withBase(certification.badge)} alt="" aria-hidden="true" />}
+                {certification.name}
+                {certification.comingSoon && <span class="certification-status">Próximamente</span>}
+              </a>
+            ) : (
+              <span class="certification-badge">
+                {certification.badge && <img src={withBase(certification.badge)} alt="" aria-hidden="true" />}
+                {certification.name}
+                {certification.comingSoon && <span class="certification-status">Próximamente</span>}
+              </span>
+            )
+          ))}
+        </div>
+      )}
 
       <div class="social-row">
         {Object.values(site.socials).map((s) => (
@@ -34,7 +59,7 @@ const lastName = nameParts.join(' ');
       </div>
     </div>
 
-    <img class="hero-avatar" src={withBase('/img/avatar.svg')} alt={`Portrait of ${site.author.name}`} width="220" height="220" />
+    <img class="hero-avatar" src={withBase('/img/avatar.jpg')} alt={`Retrato de ${site.author.name}`} width="220" height="220" />
   </div>
 </section>
 

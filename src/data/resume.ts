@@ -24,73 +24,169 @@ export interface SkillGroup {
   skills: string[];
 }
 
+export interface Certification {
+  name: string;
+  badge?: string;
+  url?: string;
+  comingSoon?: boolean;
+}
+
 /** Work history — newest first. Shown on /work */
 export const experience: Experience[] = [
   {
-    role: 'Senior Software Engineer',
-    company: 'Example Corp',
-    companyUrl: 'https://example.com',
-    location: 'Remote',
-    start: 'Mar 2024',
-    end: 'Present',
+    role: 'Arquitecto de Soluciones Senior',
+    company: 'Inetum',
+    companyUrl: 'https://www.linkedin.com/company/inetum/',
+    location: 'Híbrido',
+    start: 'Sep 2026',
+    end: 'Actualidad',
     current: true,
-    summary: 'Replace this with a one-line summary of what you own or lead.',
-    bullets: [
-      'Describe a thing you built, shipped, or led — outcomes over responsibilities.',
-      'Another bullet. Numbers help: latency cut in half, adoption up 3×, etc.',
-      'Mentoring, design reviews, on-call, whatever actually fills your week.',
-    ],
-    badges: ['TypeScript', 'Go', 'Kubernetes'],
+    summary: '',
+    bullets: [ ],
+    badges: ['BIAN', 'TOGAF', 'Azure'],
   },
   {
-    role: 'Software Engineer',
-    company: 'Startup Inc.',
-    companyUrl: 'https://example.com',
-    location: 'Portland, OR',
-    start: 'Jul 2021',
-    end: 'Feb 2024',
-    summary: 'One line about the product and your slice of it.',
-    bullets: [
-      'Owned X end to end — design, implementation, rollout.',
-      'Built Y used by Z customers.',
-    ],
+    role: 'Arquitecto de Soluciones',
+    company: 'Soaint',
+    companyUrl: 'https://www.linkedin.com/company/soaint/',
+    location: 'Híbrido',
+    start: 'Abr 2024',
+    end: 'Ago 2026',
+    current: false,
+    summary: '',
+    bullets: [],
+    badges: ['ACCORD', 'Azure', 'Dynatrace'],
+  },
+  {
+    role: 'Solution Consultant',
+    company: 'Arkano Software',
+    companyUrl: 'https://www.linkedin.com/company/arkano-latam/',
+    location: 'Híbrido',
+    start: 'Jul 2022',
+    end: 'Abr 2024',
+    current: false,
+    summary: '',
+    bullets: [],
+    badges: ['Azure', 'Power Platform'],
+  },
+  {
+    role: 'Senior Software Developer',
+    company: 'Arkano Software',
+    companyUrl: 'https://www.linkedin.com/company/arkano-latam/',
+    location: 'Presencial',
+    start: 'Mar 2019',
+    end: 'Jul 2022',
+    current: false,
+    summary: '',
+    bullets: [],
+    badges: ['Azure', 'VueJS', 'C#'],
+  },
+  {
+    role: 'Analista Desarrollador Senior',
+    company: 'IP Noticias',
+    companyUrl: 'https://www.linkedin.com/company/ipnoticias/',
+    location: 'Presencial',
+    start: 'Sep 2018',
+    end: 'Mar 2019',
+    current: false,
+    summary: '',
+    bullets: [],
+    badges: ['C#', 'SQL Server'],
+  },
+  {
+    role: 'Analista Desarrollador Senior',
+    company: 'Multi Top SAC',
+    companyUrl: 'https://www.linkedin.com/company/multi-top-s-a-c/',
+    location: 'Presencial',
+    start: 'Jul 2029',
+    end: 'Sep 2018',
+    current: false,
+    summary: '',
+    bullets: [],
+    badges: ['Power Builder', 'Angular', 'C#'],
+  },
+  {
+    role: 'Analista Programador',
+    company: 'Municipalidad de Villa María del Triunfo',
+    companyUrl: 'https://www.linkedin.com/company/municipalidad-distrital-de-villa-maria-del-triunfo/',
+    location: 'Presencial',
+    start: 'Jun 207',
+    end: 'Jul 2009',
+    current: false,
+    summary: '',
+    bullets: [],
+    badges: ['Power Builder', 'SQL Server'],
+  },
+  {
+    role: 'Programador',
+    company: 'Tecnología y Sistemas',
+    companyUrl: '',
+    location: 'Presencial',
+    start: 'Mar 2007',
+    end: 'Jun 2007',
+    current: false,
+    summary: '',
+    bullets: [],
+    badges: ['VB 6.0', '.NET'],
   },
 ];
 
 /** Smaller/older roles — rendered as compact rows under the main timeline */
 export const earlierRoles: { role: string; company: string; start: string; end: string }[] = [
-  { role: 'Engineering Intern', company: 'Some Company', start: '2020', end: '2021' },
 ];
 
 export const education: Education[] = [
   {
-    degree: 'B.S.',
-    field: 'Computer Science',
-    school: 'State University',
-    start: '2016',
-    end: '2020',
+    degree: 'Ingeniería de Sistemas',
+    field: 'Ingeniería',
+    school: 'UPC',
+    start: '2011',
+    end: '2015',
   },
 ];
 
 export const skillGroups: SkillGroup[] = [
   {
-    title: 'Languages',
-    skills: ['TypeScript', 'Python', 'Go'],
+    title: 'Arquitectura',
+    skills: ['TOGAF', 'BIAN', 'ACCORD', 'Archimate', 'C4'],
   },
   {
-    title: 'Platforms & Tools',
-    skills: ['React', 'PostgreSQL', 'Docker', 'AWS'],
+    title: 'Herramientas',
+    skills: ['Archi', 'Draw.io', 'Structurizr'],
   },
   {
-    title: 'Interests',
-    skills: ['Distributed systems', 'Developer tooling', 'Photography'],
+    title: 'Azure',
+    skills: ['API Management', 'Azure SQL', 'Azure Functions', 'Azure Redis'],
   },
+];
+
+export const certifications: Certification[] = [
+  {
+    name: 'Azure Administrator Associate',
+    url: 'https://learn.microsoft.com/api/credentials/share/en-us/richibarreno/4E4FB28AE8828073?sharingId=E6B076ADE14E58E9'
+  },
+  {
+    name: 'Azure Solutions Architect Expert',
+    url: 'https://learn.microsoft.com/api/credentials/share/en-us/richibarreno/EE79213A1C9C2553?sharingId=E6B076ADE14E58E9',
+  },
+  {
+    name: 'Azure DevOps Engineer Expert',
+    url: 'https://learn.microsoft.com/api/credentials/share/en-us/richibarreno/802E76DB383F8272?sharingId=E6B076ADE14E58E9',
+  },
+  {
+    name: 'TOGAF Enterprise Architecture Foundation',
+    url: '/assets/certifications/togaf-enterprise-architecture-foundation.pdf',
+  },
+  {
+    name: 'BIAN Foundation',
+    comingSoon: true,
+  }
 ];
 
 /** Words typed out one character at a time in the hero */
 export const typingRoles = [
-  'software engineer',
-  'occasional photographer',
-  'weekend hiker',
+  'solution architect',
+  'enterprise architect',
+  'cloud architect',
   'coffee enthusiast',
 ];

@@ -29,7 +29,7 @@ const prev = idx > 0 ? allPosts[idx - 1] : undefined;
 const next = idx >= 0 && idx < allPosts.length - 1 ? allPosts[idx + 1] : undefined;
 
 const readingTime = Math.max(1, Math.ceil((post.body?.split(/\s+/).length ?? 0) / 220));
-const dateFmt = new Intl.DateTimeFormat('en-US', { year: 'numeric', month: 'long', day: 'numeric' });
+const dateFmt = new Intl.DateTimeFormat('es-PE', { year: 'numeric', month: 'short', day: 'numeric', timeZone: 'America/Lima' });
 const description = post.data.description ?? post.data.subtitle ?? `${post.data.title} — by ${post.data.author}`;
 
 const jsonLd = {
@@ -55,7 +55,7 @@ const jsonLd = {
   <article class="section">
     <div class="container">
       <nav aria-label="Breadcrumb" style="margin-bottom: 1.5rem;">
-        <a href={withBase('/blog')}><Icon name="arrow-left" size={14} /> Back to blog</a>
+        <a href={withBase('/blog')}><Icon name="arrow-left" size={14} /> Volver al blog</a>
       </nav>
 
       <header style="max-width: 70ch;">
@@ -63,11 +63,11 @@ const jsonLd = {
           <span class="category-badge {post.data.category}">{post.data.category}</span>
           <time datetime={post.data.date.toISOString()}>{dateFmt.format(post.data.date)}</time>
           <span class="dot">·</span>
-          <span>{readingTime} min read</span>
+          <span>{readingTime} min lectura</span>
           {post.data.updated && (
             <>
               <span class="dot">·</span>
-              <span>updated {dateFmt.format(post.data.updated)}</span>
+              <span>actualizado {dateFmt.format(post.data.updated)}</span>
             </>
           )}
         </div>

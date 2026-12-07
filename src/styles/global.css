@@ -324,6 +324,41 @@ th {
   margin: 0 0 1.75rem;
 }
 
+.certification-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin: -0.75rem 0 1.75rem;
+}
+
+.certification-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.3rem 0.65rem;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  color: var(--muted);
+  font-size: 0.85rem;
+  text-decoration: none;
+}
+
+.certification-badge img {
+  width: auto;
+  height: 1.5rem;
+  object-fit: contain;
+}
+
+.certification-status {
+  padding: 0.15rem 0.45rem;
+  border-radius: 999px;
+  background: var(--surface-2);
+  color: var(--accent);
+  font-size: 0.7rem;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
 .circle-carousel {
   display: flex;
   align-items: center;

@@ -324,14 +324,6 @@ th {
   margin: 0 0 1.75rem;
 }
 
-.travel-head {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 2rem;
-  flex-wrap: wrap;
-}
-
 .circle-carousel {
   display: flex;
   align-items: center;
@@ -849,53 +841,6 @@ html[data-theme='dark'] .category-badge.tech { color: var(--accent); }
   color: var(--accent-2);
   white-space: nowrap;
 }
-
-/* ==========================================================================
-   Travel
-   ========================================================================== */
-
-.trip-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
-  gap: 1.5rem;
-}
-
-.trip-card {
-  display: block;
-  border-radius: var(--radius-lg);
-  overflow: hidden;
-  background: var(--surface);
-  border: 1px solid var(--border);
-  box-shadow: var(--shadow-sm);
-  transition: transform 0.2s ease, box-shadow 0.2s ease;
-}
-
-.trip-card:hover { transform: translateY(-4px); box-shadow: var(--shadow-md); }
-
-.trip-card .thumb {
-  aspect-ratio: 16 / 10;
-  overflow: hidden;
-  background: var(--surface-2);
-}
-
-.trip-card .thumb img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  transition: transform 0.4s ease;
-}
-
-.trip-card:hover .thumb img { transform: scale(1.04); }
-
-.trip-card .body { padding: 1.25rem 1.5rem 1.5rem; color: inherit; }
-
-.trip-card .body:hover { color: inherit; }
-
-.trip-card h3 { margin: 0.25rem 0 0.4rem; }
-
-.trip-card .meta { font-family: var(--font-mono); font-size: 0.8rem; color: var(--accent); }
-
-.trip-card p { color: var(--muted); font-size: 0.95rem; margin: 0.5rem 0 0; }
 
 .carousel {
   margin-top: 2rem;

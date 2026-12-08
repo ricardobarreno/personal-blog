@@ -6,9 +6,11 @@ name: Deploy to GitHub Pages
 # (keep `base` set) or give this repo its own subdomain.
 #
 # The live demo for this template is built inside the author's main site
-# workflow instead, so it only runs manually here.
+# workflow instead, so this workflow deploys when a pull request is approved
+# for `master` (and remains available for manual runs).
 on:
-  workflow_dispatch:
+  pull_request_review:
+    types: [submitted]
 
 permissions:
   contents: read
@@ -23,46 +25,11 @@ jobs:
   build:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - name: Checkout your repository using git
+        uses: actions/checkout@v7
 
-      - uses: actions/setup-node@v4
-        with:
-          node-version: 22
-          cache: npm
-
-      - name: Install dependencies
-        run: npm ci
-
-      - name: Type check
-        run: npm run check
-
-      - name: Build site
-        run: npm run build
-
-      - name: Read base path from astro config
-        id: base
-        run: |
-          BASE=$(node --input-type=module -e "
-            const { default: config } = await import('./astro.config.mjs');
-            console.log(config.base ?? '');
-          ")
-          echo "path=$BASE" >> "$GITHUB_OUTPUT"
-
-      # GitHub Pages serves project sites under /<repo-name>/, but Astro writes
-      # static output to dist/ root even when `base` is set. Nest the output so
-      # URLs resolve. No-op when `base` is not set (domain-root deployments).
-      - name: Nest output under base path
-        if: steps.base.outputs.path != ''
-        env:
-          BASE: ${{ steps.base.outputs.path }}
-        run: |
-          mkdir -p "dist$BASE"
-          find dist -mindepth 1 -maxdepth 1 ! -name "${BASE#/}" -exec mv {} "dist$BASE/" \;
-
-      - name: Upload Pages artifact
-        uses: actions/upload-pages-artifact@v3
-        with:
-          path: dist
+      - name: Install, build, and upload your site
+        uses: withastro/action@v6
 
   deploy:
     needs: build

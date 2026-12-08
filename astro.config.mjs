@@ -10,4 +10,7 @@ export default defineConfig({
   // (e.g. GitHub Pages project sites). Delete this line if your site lives at "/".
   base: '/astro-wanderer',
   integrations: [sitemap()],
+  build: {
+    inlineStylesheets: 'always'
+  }
 });

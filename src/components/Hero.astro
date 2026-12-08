@@ -1,7 +1,9 @@
 ---
+import { Image } from 'astro:assets';
 import { certifications, typingRoles } from '../data/resume';
 import { site, withBase } from '../data/site';
 import Icon from './Icon.astro';
+import avatarImage from '../../public/img/avatar.jpg';
 
 const rolesJson = JSON.stringify(typingRoles);
 const nameParts = site.author.name.split(' ');
@@ -59,7 +61,16 @@ const lastName = nameParts.join(' ');
       </div>
     </div>
 
-    <img class="hero-avatar" src={withBase('/img/avatar.jpg')} alt={`Retrato de ${site.author.name}`} width="220" height="220" />
+    <Image
+      src={avatarImage}
+      alt={`Retrato de ${site.author.name}`}
+      class="hero-avatar"
+      width={220}
+      height={220}
+      loading="eager"
+      fetchpriority="high"
+    />
+    <!-- <img class="hero-avatar" src={withBase('/img/avatar.jpg')} alt={`Retrato de ${site.author.name}`} width="220" height="220" /> -->
   </div>
 </section>
 

@@ -90,8 +90,8 @@ const jsonLd = {
       </div>
 
       <nav aria-label="Post navigation" class="pagination" style="justify-content: space-between; margin-top: 3rem;">
-        {next && <a href={withBase(`/blog/${next.id}/`)} style="display: inline-flex; align-items: center; gap: 0.5rem;"><Icon name="arrow-left" size={16} /> {next.data.title}</a>}
-        {prev && <a href={withBase(`/blog/${prev.id}/`)} style="display: inline-flex; align-items: center; gap: 0.5rem; margin-left: auto;">{prev.data.title} <Icon name="arrow-right" size={16} /></a>}
+        {next && <a href={withBase(`/blog/${next.id}/`)} style="display: inline-flex; align-items: center; gap: 0.5rem;"><Icon name="arrow-left" size={16} /> Anterior</a>}
+        {prev && <a href={withBase(`/blog/${prev.id}/`)} style="display: inline-flex; align-items: center; gap: 0.5rem; margin-left: auto;">Siguiente <Icon name="arrow-right" size={16} /></a>}
       </nav>
     </div>
   </article>

@@ -132,6 +132,10 @@ pre code {
   padding: 0;
 }
 
+pre[data-language="markdown"] {
+  text-wrap: wrap;
+}
+
 blockquote {
   margin: 0 0 1em;
   padding: 0.25rem 0 0.25rem 1.25rem;

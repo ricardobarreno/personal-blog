@@ -1,11 +1,11 @@
 ---
 title: 'De procesos a capacidades: cambiando la mentalidad de diseño arquitectónico con BIAN'
 subtitle: Cómo pasar de diseñar soluciones alrededor de procesos a construir arquitecturas basadas en capacidades de negocio.
-date: 2026-12-14
-tags: [BIAN, Capacidades]
+date: 2026-12-13
+tags: [BIAN, Capacidades, Arquitectura de Soluciones]
 category: 'arquitectura-empresarial'
 author: Ricardo Barreno
-description: ''
+description: 'Explora como BIAN permite cambiar la perspectiva del diseño arquitectónico, pasando de los procesos a las capacidades de negocio para construir soluciones más reutilizables y alineadas con el negocio.'
 ---
 
 ## Introducción
